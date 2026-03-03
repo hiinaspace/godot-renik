@@ -39,5 +39,10 @@ else:
 		"bin/addons/godot_renik/bin/libgodot_renik{}{}".format(env["suffix"], env["SHLIBSUFFIX"]),
 		source=sources,
 	)
-Default(library)
 
+metadata = env.Install(
+	"bin/addons/godot_renik",
+	"addons/godot_renik/godot_renik.gdextension",
+)
+
+Default(library, metadata)

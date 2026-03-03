@@ -32,12 +32,17 @@ cd godot-renik
 
 Or manually:
 ```bash
-scons target=template_release generate_bindings=no arch=universal precision=single
+scons target=template_debug generate_bindings=no precision=single
+scons target=template_release generate_bindings=no precision=single
+scons target=template_debug generate_bindings=no precision=double
+scons target=template_release generate_bindings=no precision=double
 ```
 
 ## Installation
 
-Copy the `bin/addons/godot_renik` folder to your Godot project's `addons` directory, then enable the plugin in Project Settings.
+Copy the `bin/addons/godot_renik` folder to your Godot project's `addons` directory.
+
+This project is a GDExtension (not an `EditorPlugin`), so it does not appear in Project Settings -> Plugins unless a separate `plugin.cfg` wrapper is added.
 
 ## Usage
 
@@ -56,4 +61,3 @@ To view the documentation:
 ## License
 
 See LICENSE file for details.
-
